@@ -1,26 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
-  <!-- Base U body (left stem + smooth semicircular bottom + lower right stub) -->
-  <path
-    d="M15 11H27V37C27 40.3137 29.6863 43 33 43C36.3137 43 39 40.3137 39 37V35H51V37C51 46.9411 42.9411 55 33 55C23.0589 55 15 46.9411 15 37V11Z"
-    fill="#1A1E24"
-  />
-  <!-- Signal Orange snap-bar wedged in the unsealed gap -->
-  <rect
-    x="38.2"
-    y="29.4"
-    width="12.2"
-    height="3.2"
-    transform="rotate(-8 44.3 31)"
-    fill="#FF5500"
-  />
-  <!-- Detached upper-right segment tilted outward/unsealed -->
-  <rect
-    x="36.1"
-    y="10.4"
-    width="12.2"
-    height="16.8"
-    transform="rotate(-12.5 42.2 18.8)"
-    fill="#1A1E24"
-  />
+  <rect width="64" height="64" rx="14" fill="#F6F3EC" />
+  <rect x="7" y="7" width="50" height="50" rx="9" stroke="#1A1D20" stroke-width="1.5" stroke-opacity="0.18" />
+  <!-- Top & bottom architectural hanging steel bars -->
+  <line x1="15" y1="16" x2="49" y2="16" stroke="#1A1D20" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="15" y1="48" x2="49" y2="48" stroke="#1A1D20" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Axial disassembly drafting line + copper datum -->
+  <line x1="19" y1="32" x2="45" y2="32" stroke="#D45D2A" stroke-width="1.6" stroke-dasharray="3 3" stroke-linecap="round" />
+  <rect x="21" y="23" width="8" height="18" rx="1.5" fill="#1A1D20" />
+  <rect x="35" y="25" width="8" height="14" rx="1.5" stroke="#1A1D20" stroke-width="2" fill="#DBC8B0" />
+  <circle cx="32" cy="32" r="2.2" fill="#D45D2A" />
 </svg>
